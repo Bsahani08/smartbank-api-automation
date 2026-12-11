@@ -176,4 +176,4 @@ This is a test automation framework built around a **simulated banking payment A
 
 **GitHub:** https://github.com/Bsahani08/smartbank-api-automation
 
-Thanks for checking out my project!
+
